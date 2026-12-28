@@ -13,6 +13,7 @@ I'm a software developer and a master's student in computer science at Georgia T
 ## Research projects
 
 - [vlm-perspective-taking](https://github.com/kiwipeace01/vlm-perspective-taking) tests whether a vision-language model can describe a scene from someone else's point of view, or only from the camera's. Three small open models did no better than guessing on someone else's left and right, but a simple program could read which way the person faces from inside them. Python, PyTorch, Hugging Face.
+- [fingerspelling-adaptation](https://github.com/kiwipeace01/fingerspelling-adaptation) tests whether a model that reads American Sign Language fingerspelling forgets letters when it learns from one new person. After gentle training on ten phrases, it read letters missing from them as well as before. After very strong training, it missed about one in five of them. Python, PyTorch.
 - [Self-driving car study](https://github.com/kiwipeace01/CS7633---Human-Robot-Interaction-Project) looks at how much a self-driving car should tell pedestrians. Seven people tried it in virtual reality, and understood the car better when it showed a message than when it only showed a light. I built the VR simulation. Unity, Meta Quest, Python. Team of two.
 - [Sleep for neural networks](https://github.com/jcardenas45/Human-and-ML) adds a sleep phase between tasks, which raised accuracy across five tasks from 31% to 49%. PyTorch. Team of four.
 
